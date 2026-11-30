@@ -1,4 +1,4 @@
-# Resumen: Procesamiento Digital de Señales y Pantallas LCD 16x2 con ESP32
+# Procesamiento Digital de Señales y Pantallas LCD 16x2 con ESP32
 
 ## 1. Fundamentos del Procesamiento Digital de Señales (DSP)
 
