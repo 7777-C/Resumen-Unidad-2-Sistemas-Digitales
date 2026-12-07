@@ -1,4 +1,4 @@
-# Resumen y Reflexión · Práctica AP5–AP6: Monitoreo de Temperatura con LM35 y LCD 16x2 (ESP32)
+# Monitoreo de Temperatura con LM35 y LCD 16x2 (ESP32)
 
 ## 1. Resumen de la Práctica
 
