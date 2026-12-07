@@ -4,7 +4,7 @@ Este resumen unifica los conceptos de **FreeRTOS** (Sistema Operativo de Tiempo 
 
 ---
 
-## Parte 1: FreeRTOS y Arquitectura Embebida en ESP32
+## FreeRTOS y Arquitectura Embebida en ESP32
 
 ### 1. ¿Qué es un RTOS?
 * **Real-Time Operating System:** Un sistema operativo ligero para microcontroladores donde lo urgente se atiende **primero y a tiempo (determinista)**. No busca ser más rápido en promedio, sino **predecible**.
@@ -30,7 +30,7 @@ FreeRTOS viene incluido de forma nativa y gestiona los dos núcleos iguales del 
 
 ---
 
-## Parte 2: Fundamentos de Comunicación Serial
+## Fundamentos de Comunicación Serial
 
 * **Niveles lógicos (ESP32):** $3,3\text{ V} = 1$ lógico (alto), $0\text{ V} = 0$ lógico (bajo).
 * **Bit y Byte:** Un byte son 8 bits. **MSB** es el bit más significativo ($b_7$) y **LSB** el menos significativo ($b_0$).
@@ -48,7 +48,7 @@ FreeRTOS viene incluido de forma nativa y gestiona los dos núcleos iguales del 
 
 ---
 
-## Parte 3: Interfaces Seriales en Detalle
+## Interfaces Seriales en Detalle
 
 ### 1. UART (*Universal Asynchronous Receiver-Transmitter*)
 * **Conexión:** Punto a punto (solo 2 dispositivos). Se cruzan los cables: **TX $\rightarrow$ RX** y **RX $\leftarrow$ TX** (+ GND).
@@ -85,7 +85,7 @@ FreeRTOS viene incluido de forma nativa y gestiona los dos núcleos iguales del 
 
 ---
 
-## Parte 4: Tabla Comparativa y Guía de Selección
+## Tabla Comparativa y Guía de Selección
 
 | Criterio | UART | I2C | SPI |
 | :--- | :--- | :--- | :--- |
