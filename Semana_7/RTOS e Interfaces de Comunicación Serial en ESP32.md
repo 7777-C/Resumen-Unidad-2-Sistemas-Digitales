@@ -1,4 +1,4 @@
-# Sistemas Digitales · Semana 7: RTOS e Interfaces de Comunicación Serial en ESP32
+# RTOS e Interfaces de Comunicación Serial en ESP32
 
 Este resumen unifica los conceptos de **FreeRTOS** (Sistema Operativo de Tiempo Real) y las **interfaces de comunicación serial (UART, I2C y SPI)** aplicados al microcontrolador **ESP32**.
 
