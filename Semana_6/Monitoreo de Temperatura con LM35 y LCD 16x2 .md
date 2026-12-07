@@ -13,7 +13,7 @@ La práctica consistió en diseñar, montar y programar un sistema embebido en u
 
 ## 2. Lo que se Entendió en la Práctica
 
-* **El compromiso del tamaño de ventana ($N$):** Aumentar el número de muestras $N$ reduce el ruido y estabiliza la lectura, pero introduce un retardo proporcional ante cambios bruscos de temperatura (por ejemplo, con $N=30$ y $T_s=100\text{ ms}$, la ventana abarca $\approx 3\text{ s}$). Seleccionar $N$ implica equilibrar estabilidad frente a rapidez de respuesta.
+* **El compromiso del tamaño de ventana ($N$):** Aumentar el número de muestras $N$ reduce el ruido y estabiliza la lectura, pero introduce un retardo proporcional ante cambios bruscos de temperatura. Seleccionar $N$ implica equilibrar estabilidad frente a rapidez de respuesta.
 * **La utilidad práctica de la histéresis:** Utilizar un único umbral de comparación (como $27\,^\circ\text{C}$) provocaría que el LED parpadee o conmute erráticamente por el ruido natural de la señal. Establecer una banda muerta entre $26\,^\circ\text{C}$ y $28\,^\circ\text{C}$ garantiza estabilidad en el accionamiento.
 * **Importancia de la validación modular:** Probar por separado cada bloque (LCD, escáner I2C, lectura del sensor y salida del LED) antes de integrar el sistema completo permitió aislar y corregir rápidamente fallos como la asignación incorrecta del pin GPIO del LED.
 
