@@ -1,4 +1,4 @@
-# Semana 9: Sistemas Operativos de Tiempo Real (RTOS), procesos, threads y conceptos de planificación
+# Sistemas Operativos de Tiempo Real (RTOS), procesos, threads y conceptos de planificación
 
 ## 1. Introducción
 
