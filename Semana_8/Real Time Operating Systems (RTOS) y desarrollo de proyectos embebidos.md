@@ -126,38 +126,7 @@ Su funcionamiento es el siguiente:
 Este proyecto demuestra cómo se relacionan el hardware y el software en
 un sistema embebido.
 
-## 9. Preguntas de repaso
-
-**1. ¿Qué es un sistema embebido?**
-
-Es un sistema electrónico que combina hardware y software para realizar
-una función específica.
-
-**2. ¿Qué significa RTOS?**
-
-Real Time Operating System, que significa Sistema Operativo de Tiempo
-Real.
-
-**3. ¿Cuál es el objetivo principal de un RTOS?**
-
-Administrar las tareas y garantizar respuestas predecibles dentro de los
-tiempos establecidos.
-
-**4. ¿Qué es el determinismo?**
-
-Es la capacidad de ofrecer respuestas predecibles en el tiempo.
-
-**5. ¿Cuál es la diferencia entre Hard Real-Time y Soft Real-Time?**
-
-En Hard Real-Time incumplir un plazo puede provocar una falla grave; en
-Soft Real-Time los retrasos afectan principalmente la calidad del
-servicio.
-
-**6. ¿Qué elementos forman un sistema embebido?**
-
-Microcontrolador, sensores, actuadores, software y alimentación.
-
-## 10. Conclusión
+## 9. Conclusión
 
 Los sistemas embebidos permiten desarrollar dispositivos electrónicos
 capaces de realizar funciones específicas mediante la integración de
