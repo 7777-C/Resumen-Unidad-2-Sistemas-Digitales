@@ -198,11 +198,11 @@ nuevos datos y que debe procesarlos.
 
 Imaginemos un sistema embebido que realiza tres actividades:
 
-  Tarea     Actividad                        Prioridad
-  --------- -------------------------------- -----------
-  Tarea A   Leer un sensor de temperatura.   Alta
-  Tarea B   Actualizar la pantalla LCD.      Media
-  Tarea C   Enviar datos por Wi-Fi.          Baja
+| Tarea | Actividad | Prioridad |
+|---|---|---|
+| Tarea A | Leer un sensor de temperatura. | Alta |
+| Tarea B | Actualizar la pantalla LCD. | Media |
+| Tarea C | Enviar datos por Wi-Fi. | Baja |
 
 Cuando las tres tareas están listas para ejecutarse, el planificador
 puede dar preferencia a la tarea A por tener mayor prioridad.
