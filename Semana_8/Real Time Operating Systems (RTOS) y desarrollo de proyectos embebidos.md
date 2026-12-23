@@ -56,21 +56,12 @@ Existen tres tipos principales:
 
 ## 5. Diferencia entre RTOS y un sistema operativo convencional
 
-  -----------------------------------------------------------------------
-  RTOS                                Sistema operativo convencional
-  ----------------------------------- -----------------------------------
-  Prioriza los tiempos de respuesta.  Prioriza el rendimiento general y
-                                      la experiencia del usuario.
-
-  Busca respuestas predecibles.       No garantiza tiempos específicos de
-                                      respuesta.
-
-  Se utiliza frecuentemente en        Se utiliza en computadoras y
-  sistemas embebidos.                 dispositivos generales.
-
-  Administra tareas con prioridades   Administra aplicaciones y procesos
-  temporales.                         generales.
-  -----------------------------------------------------------------------
+| RTOS | Sistema operativo convencional |
+|---|---|
+| Prioriza los tiempos de respuesta. | Prioriza el rendimiento general y la experiencia del usuario. |
+| Busca respuestas predecibles. | No garantiza tiempos específicos de respuesta. |
+| Se utiliza frecuentemente en sistemas embebidos. | Se utiliza en computadoras y dispositivos generales. |
+| Administra tareas con prioridades temporales. | Administra aplicaciones y procesos generales. |
 
 ## 6. ¿Qué es un proyecto embebido?
 
