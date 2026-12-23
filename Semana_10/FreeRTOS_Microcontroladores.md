@@ -175,18 +175,11 @@ una pantalla LCD y un ventilador.
 
 El programa puede dividirse en tres tareas:
 
-  -----------------------------------------------------------------------
-  Tarea                               Función
-  ----------------------------------- -----------------------------------
-  Tarea 1: Lectura                    Obtiene la temperatura del sensor.
-
-  Tarea 2: Visualización              Muestra la temperatura en la
-                                      pantalla LCD.
-
-  Tarea 3: Control                    Compara la temperatura con un
-                                      límite y activa o desactiva el
-                                      ventilador.
-  -----------------------------------------------------------------------
+| Tarea | Función |
+|---|---|
+| Tarea 1: Lectura | Obtiene la temperatura del sensor. |
+| Tarea 2: Visualización | Muestra la temperatura en la pantalla LCD. |
+| Tarea 3: Control | Compara la temperatura con un límite y activa o desactiva el ventilador. |
 
 ### Funcionamiento
 
@@ -231,20 +224,8 @@ Utilizar FreeRTOS no garantiza automáticamente que todas las tareas
 cumplan sus plazos. El resultado depende del diseño del sistema, las
 prioridades, los recursos disponibles y las pruebas realizadas.
 
-## 11. Buenas prácticas al trabajar con FreeRTOS
 
-1.  Asignar una función específica a cada tarea.
-2.  Evitar crear tareas innecesarias.
-3.  Definir prioridades de acuerdo con la importancia de cada actividad.
-4.  Utilizar colas para intercambiar datos entre tareas cuando sea
-    conveniente.
-5.  Proteger los recursos compartidos mediante mecanismos adecuados.
-6.  Controlar el tamaño de las pilas y el uso de memoria.
-7.  Evitar que una tarea consuma el procesador sin necesidad.
-8.  Probar cada tarea antes de integrar el sistema completo.
-9.  Verificar el comportamiento ante errores y eventos inesperados.
-
-## 12. Preguntas de repaso
+## 11. Preguntas de repaso
 
 **1. ¿Qué es FreeRTOS?**
 
@@ -296,7 +277,7 @@ consumo energético.
 No. Es necesario diseñar correctamente las tareas, asignar prioridades y
 comprobar el comportamiento temporal del sistema.
 
-## 13. Conclusión
+## 12. Conclusión
 
 FreeRTOS es una herramienta importante para desarrollar sistemas
 embebidos porque permite organizar diferentes actividades mediante
@@ -306,19 +287,6 @@ sensores, controlar actuadores y actualizar dispositivos de salida de
 manera coordinada. Sin embargo, es necesario administrar correctamente
 la memoria, el procesador y los recursos compartidos para conseguir un
 funcionamiento estable y cumplir los tiempos requeridos.
-
-## 14. Ideas clave para recordar
-
--   FreeRTOS es un sistema operativo de tiempo real para sistemas
-    embebidos.
--   El kernel administra las funciones principales del sistema.
--   Las tareas realizan actividades específicas.
--   El scheduler selecciona qué tarea se ejecuta.
--   Las prioridades determinan la preferencia de ejecución.
--   Las colas permiten intercambiar información.
--   Los semáforos ayudan a coordinar tareas.
--   Los mutex protegen recursos compartidos.
--   Los temporizadores de software permiten programar acciones
     temporales.
 -   La memoria y la capacidad del microcontrolador deben considerarse al
     diseñar el proyecto.
