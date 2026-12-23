@@ -1,4 +1,4 @@
-# Semana 10: Introducción a FreeRTOS y FreeRTOS para microcontroladores
+# Introducción a FreeRTOS y FreeRTOS para microcontroladores
 
 ## 1. Introducción
 
