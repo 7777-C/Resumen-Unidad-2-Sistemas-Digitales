@@ -1,4 +1,4 @@
-# Semana 8: Real Time Operating Systems (RTOS) y desarrollo de proyectos embebidos
+# Real Time Operating Systems (RTOS) y desarrollo de proyectos embebidos
 
 ## 1. Introducción a los sistemas embebidos
 
