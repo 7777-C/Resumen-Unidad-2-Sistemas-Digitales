@@ -228,56 +228,7 @@ La planificación es fundamental porque permite:
 Una planificación incorrecta puede provocar retrasos, bloqueos o
 incumplimiento de los plazos establecidos.
 
-## 12. Preguntas de repaso
-
-**1. ¿Qué es un proceso?**
-
-Es un programa en ejecución que dispone de recursos y un contexto
-propio.
-
-**2. ¿Qué es un thread o hilo?**
-
-Es una secuencia de ejecución dentro de un proceso que puede compartir
-recursos con otros hilos.
-
-**3. ¿Qué es una tarea en FreeRTOS?**
-
-Es una unidad de ejecución administrada por el RTOS que realiza una
-actividad específica.
-
-**4. ¿Cuál es la función del scheduler?**
-
-Decidir qué tarea debe ejecutarse y cuándo debe utilizar el procesador.
-
-**5. ¿Qué significa planificación preventiva?**
-
-Es un tipo de planificación que permite interrumpir una tarea para
-ejecutar otra de mayor prioridad.
-
-**6. ¿Qué es un cambio de contexto?**
-
-Es el proceso de pasar la ejecución de una tarea a otra, guardando y
-recuperando sus estados.
-
-**7. ¿Para qué sirven las colas?**
-
-Para intercambiar información entre tareas de manera organizada.
-
-**8. ¿Cuál es la función de un mutex?**
-
-Proteger un recurso compartido para evitar accesos simultáneos
-conflictivos.
-
-**9. ¿Qué es la latencia?**
-
-Es el tiempo que transcurre entre la ocurrencia de un evento y el inicio
-de la respuesta del sistema.
-
-**10. ¿Qué es un deadline?**
-
-Es el tiempo límite en el que una tarea debe completar su ejecución.
-
-## 13. Conclusión
+## 12. Conclusión
 
 Los procesos, hilos y tareas son conceptos fundamentales para comprender
 cómo se ejecutan las actividades dentro de un sistema operativo. En los
