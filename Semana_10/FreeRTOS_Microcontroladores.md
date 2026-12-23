@@ -224,60 +224,7 @@ Utilizar FreeRTOS no garantiza automáticamente que todas las tareas
 cumplan sus plazos. El resultado depende del diseño del sistema, las
 prioridades, los recursos disponibles y las pruebas realizadas.
 
-
-## 11. Preguntas de repaso
-
-**1. ¿Qué es FreeRTOS?**
-
-Es un sistema operativo de tiempo real diseñado para sistemas embebidos
-y microcontroladores, que permite organizar y administrar diferentes
-tareas.
-
-**2. ¿Cuál es la función del kernel?**
-
-Administrar las tareas y proporcionar los mecanismos básicos de
-planificación y sincronización.
-
-**3. ¿Qué es una tarea en FreeRTOS?**
-
-Es una unidad de ejecución que realiza una actividad específica dentro
-del programa.
-
-**4. ¿Para qué sirve el scheduler?**
-
-Para seleccionar qué tarea lista debe ejecutarse en el procesador.
-
-**5. ¿Para qué se utilizan las colas?**
-
-Para intercambiar información entre diferentes tareas.
-
-**6. ¿Cuál es la función de los semáforos?**
-
-Coordinar tareas y señalizar eventos o controlar el acceso a
-determinados recursos.
-
-**7. ¿Qué diferencia existe entre un semáforo y un mutex?**
-
-Un semáforo se utiliza principalmente para señalización y coordinación;
-un mutex se utiliza para proteger el acceso exclusivo a un recurso
-compartido.
-
-**8. ¿Qué función tienen los temporizadores de software?**
-
-Permiten ejecutar acciones después de un tiempo determinado o de manera
-periódica.
-
-**9. ¿Qué recursos debe considerar FreeRTOS en un microcontrolador?**
-
-Memoria RAM, capacidad del procesador, temporización, periféricos y
-consumo energético.
-
-**10. ¿FreeRTOS garantiza que todas las tareas cumplan sus plazos?**
-
-No. Es necesario diseñar correctamente las tareas, asignar prioridades y
-comprobar el comportamiento temporal del sistema.
-
-## 12. Conclusión
+## 11. Conclusión
 
 FreeRTOS es una herramienta importante para desarrollar sistemas
 embebidos porque permite organizar diferentes actividades mediante
@@ -287,6 +234,3 @@ sensores, controlar actuadores y actualizar dispositivos de salida de
 manera coordinada. Sin embargo, es necesario administrar correctamente
 la memoria, el procesador y los recursos compartidos para conseguir un
 funcionamiento estable y cumplir los tiempos requeridos.
-    temporales.
--   La memoria y la capacidad del microcontrolador deben considerarse al
-    diseñar el proyecto.
