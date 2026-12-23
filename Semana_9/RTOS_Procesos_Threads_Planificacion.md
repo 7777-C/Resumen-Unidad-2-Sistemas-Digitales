@@ -58,19 +58,11 @@ planificador decide cuándo puede utilizar el procesador.
 
 ## 5. Diferencias entre proceso, thread y tarea
 
-  -----------------------------------------------------------------------
-  Concepto                            Descripción
-  ----------------------------------- -----------------------------------
-  Proceso                             Programa en ejecución que dispone
-                                      de recursos y contexto propios.
-
-  Thread o hilo                       Flujo de ejecución dentro de un
-                                      proceso. Puede compartir recursos
-                                      con otros hilos del mismo proceso.
-
-  Task o tarea                        Unidad de ejecución administrada
-                                      por un RTOS, como FreeRTOS.
-  -----------------------------------------------------------------------
+| Concepto | Descripción |
+|---|---|
+| Proceso | Programa en ejecución que dispone de recursos y contexto propios. |
+| Thread o hilo | Flujo de ejecución dentro de un proceso. Puede compartir recursos con otros hilos del mismo proceso. |
+| Task o tarea | Unidad de ejecución administrada por un RTOS, como FreeRTOS. |
 
 Aunque están relacionados, estos conceptos no son exactamente iguales.
 Su uso y definición pueden variar según el sistema operativo.
