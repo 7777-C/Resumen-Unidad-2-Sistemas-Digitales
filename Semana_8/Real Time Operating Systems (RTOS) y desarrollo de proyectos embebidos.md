@@ -46,23 +46,13 @@ determinada.
 
 Existen tres tipos principales:
 
-  -----------------------------------------------------------------------
-  Tipo                    Descripción             Ejemplo
-  ----------------------- ----------------------- -----------------------
-  Hard Real-Time          No cumplir el tiempo    Sistemas de control
-                          establecido puede       aeronáutico.
-                          provocar una falla      
-                          grave.                  
+Existen tres tipos principales:
 
-  Soft Real-Time          Los retrasos afectan la Reproducción
-                          calidad, pero no        multimedia.
-                          provocan necesariamente 
-                          una falla total.        
-
-  Firm Real-Time          Los resultados que      Procesamiento periódico
-                          llegan tarde pierden su de información.
-                          utilidad.               
-  -----------------------------------------------------------------------
+| Tipo | Descripción | Ejemplo |
+|---|---|---|
+| Hard Real-Time | No cumplir el tiempo establecido puede provocar una falla grave. | Sistemas de control aeronáutico. |
+| Soft Real-Time | Los retrasos afectan la calidad del servicio, pero no provocan necesariamente una falla total. | Reproducción multimedia. |
+| Firm Real-Time | Los resultados que llegan tarde pierden su utilidad. | Procesamiento periódico de información. |
 
 ## 5. Diferencia entre RTOS y un sistema operativo convencional
 
